@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post in detail</title>
+    <link rel="stylesheet" href="public/show.css">
+    <style>
+        body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fafafa;
+    padding: 20px;
+    color: #333;
+}
+
+h2 {
+    text-align: center;
+    color: #444;
+    margin-bottom: 25px;
+}
+
+.post1 {
+    background-color: white;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.user {
+    color: #007bff;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.content {
+    font-size: 18px;
+    line-height: 1.5;
+    color: #555;
+}
+
+p {
+    max-width: 600px;
+    margin: 0 auto 15px auto;
+    font-size: 14px;
+    color: #666;
+}
+
+    </style>
+    
+    
+</head>
+<body>
+    <h2> Here is your post in detail</h2>
+    <p>Post id: <%= post.id %></p>
+    <div class="post1">
+        <h3 class="user">@<%= post.username%></h3>
+        <h4><%= post.content %></h4>
+    </div>
+</body>
+</html>
